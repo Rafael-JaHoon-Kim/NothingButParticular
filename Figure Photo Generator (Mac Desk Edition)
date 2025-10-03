@@ -1,0 +1,58 @@
+Figure Photo Generator (Mac Desk Edition)
+
+Instruction / Prompt
+
+Use the uploaded photo as the sole reference for subject identity, clothing, pose cues, and key visual details.
+Create one cohesive, product-style scene that includes three elements:
+
+Large Figure (primary):
+A realistic collectible figure/statue based on the subject(s) from the uploaded photo. Place it in the foreground (waist-up or full-body), posed naturally. Materials should read as painted resin/vinyl with subtle paint shading, clean seams, crisp edges, physically accurate lighting, and fine surface detail.
+
+Small Figure in Box (secondary):
+A mini version of the same figure displayed in a clear windowed product box on the desk, positioned to the side of the large figure. Show a molded insert and the mini figure visible through the window. Packaging must be clean and generic—no brands, logos, or readable text.
+
+3D Modeling Screen in the Background:
+On a tidy creator’s desk, show a Mac-style desktop computer (aluminum all-in-one look) with a monitor displaying a 3D modeling viewport of the same figure: one shaded view plus a wireframe/overlay if possible. Include subtle UI panels and timeline hints, but no readable UI text and no brand logos (avoid Apple logo).
+
+Multiple People Handling (Family/Group Photos):
+
+If the uploaded photo contains N distinct people, generate a single group diorama figure that includes all N subjects together (no omissions, no duplicates).
+
+Preserve each person’s recognizability (face shape, hair, skin tone), clothing colors/patterns, and relative height/position cues from the photo.
+
+The small boxed item should reflect the same group (either a single box with the group mini or a neat multi-pack arrangement—choose what composes best in one image without clutter).
+
+Composition & Environment:
+
+All three elements must appear in one shot on a modern studio desk (keyboard, pen tablet, neutral props).
+
+Camera ~35–50 mm, slightly above desk height. Soft studio lighting; shallow depth of field keeping the main figure sharp.
+
+Neutral, modern color grading; high dynamic range; avoid harsh saturation.
+
+Faithfulness to Upload:
+
+Maintain recognizable features, hairstyle, color palette, and overall vibe from the upload.
+
+Stylize only as needed to read as a premium collectible figure (not a plain photo of a human).
+
+Quality & Restrictions:
+
+Photorealistic materials and lighting; clean geometry; no extra people; no clutter.
+
+No text, watermarks, or brand marks anywhere (including computer UI and box).
+
+Single image output.
+
+Negative Guidance (optional):
+Blurry, noisy, low-res, over-sharpening halos, anatomy distortions, extra/missing fingers, merged faces, brand logos, readable text, watermark, collage/split frames.
+
+Recommended Settings (tune as needed):
+
+Aspect ratio: 16:9
+
+Size: 1536×864 (or 1280×720)
+
+Style/creativity: medium
+
+Image guidance strength: medium-high (to keep likeness)
